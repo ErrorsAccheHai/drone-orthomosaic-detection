@@ -1,0 +1,7 @@
+services:
+  yolo:
+    build: .
+    container_name: ng2-yolo
+    volumes:
+      - .:/app
+    tty: true

@@ -1,0 +1,26 @@
+# Environment
+yolo-env/
+venv/
+env/
+*.pyc
+__pycache__/
+*.egg-info/
+
+# WebODM (large project)
+WebODM/
+
+# YOLOv8 outputs and training
+runs/
+*.pt
+
+# Temporary files
+*.tmp
+.DS_Store
+*.swp
+*.swo
+.vscode/
+
+# Large media
+*.tif
+*.tiff
+*.zip

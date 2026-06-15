@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['building']
+
+roboflow:
+  workspace: object-detection-lkq6h
+  project: drone-czn4l
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/object-detection-lkq6h/drone-czn4l/dataset/1
